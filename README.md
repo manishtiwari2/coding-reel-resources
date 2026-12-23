@@ -1,7 +1,8 @@
 # Coding Reel resources
 
-Free code and cheat sheets from the Reels on [@techwithmanish.ai](https://www.instagram.com/techwithmanish.ai/).
+Free code and cheat sheets from the Reels and posts on [@techwithmanish.ai](https://www.instagram.com/techwithmanish.ai/).
 
-| Reel | Folder |
+| Post | Folder |
 |---|---|
 | Which finishes first? | [reel-05-three-speeds](reel-05-three-speeds/) |
+| AI Engineer roadmap 2027 | [post-02-ai-roadmap](post-02-ai-roadmap/) |
