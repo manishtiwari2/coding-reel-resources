@@ -7,3 +7,4 @@ Free code and cheat sheets from the Reels and posts on [@techwithmanish.ai](http
 | Which finishes first? | [reel-05-three-speeds](reel-05-three-speeds/) |
 | AI Engineer roadmap 2027 | [post-02-ai-roadmap](post-02-ai-roadmap/) |
 | 7 AI skills to learn for 2027 | [post-03-ai-skills](post-03-ai-skills/) |
+| YouTube link to handwritten notes | [reel-06-youtube-notes](reel-06-youtube-notes/) |
