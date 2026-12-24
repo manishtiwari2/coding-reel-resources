@@ -8,3 +8,4 @@ Free code and cheat sheets from the Reels and posts on [@techwithmanish.ai](http
 | AI Engineer roadmap 2027 | [post-02-ai-roadmap](post-02-ai-roadmap/) |
 | 7 AI skills to learn for 2027 | [post-03-ai-skills](post-03-ai-skills/) |
 | YouTube link to handwritten notes | [reel-06-youtube-notes](reel-06-youtube-notes/) |
+| 3 ways to undo a Git mistake | [reel-07-git-undo](reel-07-git-undo/) |
