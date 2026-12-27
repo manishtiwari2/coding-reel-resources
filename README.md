@@ -4,6 +4,7 @@ Free code and cheat sheets from the Reels and posts on [@techwithmanish.ai](http
 
 | Post | Folder |
 |---|---|
+| 10 free courses before 2027 | [post-11-free-courses](post-11-free-courses/) |
 | ₹4999 order for ₹1: inside your backend | [reel-10-request-flow](reel-10-request-flow/) |
 | 5 free GitHub repos, in order | [post-09-repo-path](post-09-repo-path/) |
 | Which finishes first? | [reel-05-three-speeds](reel-05-three-speeds/) |
