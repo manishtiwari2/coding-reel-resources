@@ -4,6 +4,7 @@ Free code and cheat sheets from the Reels and posts on [@techwithmanish.ai](http
 
 | Post | Folder |
 |---|---|
+| 12 hour challenge: DSA, system design, AI | [reel-14-12-hour](reel-14-12-hour/) |
 | Your first pull request in 5 steps | [reel-13-first-pr](reel-13-first-pr/) |
 | Winter of Code Social: beginner guide | [reel-12-wocs](reel-12-wocs/) |
 | 10 free courses before 2027 | [post-11-free-courses](post-11-free-courses/) |
